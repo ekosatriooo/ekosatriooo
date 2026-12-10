@@ -1,0 +1,104 @@
+CRITICAL - 2025-07-27 09:40:26 --> syntax error, unexpected token "class", expecting "," or ";"
+in APPPATH\Views\v_template_front_end.php on line 127.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 3 APPPATH\Controllers\Home.php(30): view('v_template_front_end', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:46:11 --> syntax error, unexpected token "class", expecting "," or ";"
+in APPPATH\Views\v_template_front_end.php on line 127.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 3 APPPATH\Controllers\Home.php(30): view('v_template_front_end', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:47:23 --> syntax error, unexpected token "class", expecting "," or ";"
+in APPPATH\Views\v_template_front_end.php on line 127.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 3 APPPATH\Controllers\Home.php(30): view('v_template_front_end', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:56:01 --> Undefined variable $active
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $active', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:57:56 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:57:58 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:58:14 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:58:15 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:58:16 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-27 09:58:16 --> Undefined variable $isActive
+in APPPATH\Views\v_template_front_end.php on line 126.
+ 1 APPPATH\Views\v_template_front_end.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isActive', 'APPPATH\\Views\\v_template_front_end.php', 126)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\v_template_front_end.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1142): CodeIgniter\View\View->render('v_template_front_end', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('v_template_front_end', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(902): App\Controllers\Home->Wilayah('16')
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
